@@ -1,11 +1,11 @@
 {
   "name": "alexa-cookie-service",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "REST service and Docker wrapper around alexa-cookie for FHEM echodevice",
   "main": "src/server.js",
   "type": "commonjs",
   "engines": {
-    "node": ">=22.24.0"
+    "node": ">=26.15.0"
   },
   "scripts": {
     "start": "node src/server.js",
@@ -17,7 +17,7 @@
   "dependencies": {
     "alexa-cookie2": "^5.0.6",
     "express": "^5.3.0",
-    "helmet": "^8.3.1",
+    "helmet": "^9.0.0",
     "morgan": "^1.12.1"
   }
 }
